@@ -3,7 +3,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
-An ETL pipeline that scrapes book and quote data from public websites, processes it through a cleaning/transformation layer, persists to SQLite, and spits out a PDF report with charts.
+An ETL pipeline that scrapes book and quote data from public websites, processes it through a cleaning/transformation layer, persists to SQLite, and gives out a PDF report with charts.
 
 Built this to practice building modular data pipelines — each component (scraper, cleaner, DB, report generator) is decoupled and can be extended independently.
 
